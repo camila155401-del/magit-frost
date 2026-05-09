@@ -1,0 +1,60 @@
+<!-- Proyectos.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <title>Magic Frost | Pedidos</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="servicios.html">Menú</a></li>
+            <li><a href="Proyectos.html">Pedidos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+
+        <section class="block">
+
+            <h1>
+                Pedidos Especiales 🎉
+            </h1>
+
+            <p>
+                Cotiza fácilmente tus pedidos para fiestas, cumpleaños y eventos especiales.
+            </p>
+
+            <div class="calc-box">
+
+                <input 
+                    type="number"
+                    id="cantidad"
+                    class="input-style"
+                    placeholder="Cantidad de Helados"
+                    min="1"
+                >
+
+                <button class="btn-ice" onclick="calcularHelado()">
+                    Cotizar Pedido
+                </button>
+
+                <div id="resultado"></div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
